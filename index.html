@@ -1,0 +1,2271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vantage Dental Clinic | Expert Dental Care in Faisalabad</title>
+
+    <!-- Google Fonts: Poppins + Playfair Display + Dancing Script (signature) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        /* =====================================================
+           CSS CUSTOM PROPERTIES
+        ===================================================== */
+        :root {
+            --white: #FFFFFF;
+            --soft-blue: #E3F2FD;
+            --sky-blue: #72B0E2;
+            --navy: #1A374D;
+            --primary-blue: #2196F3;
+            --primary-blue-hover: #1976D2;
+            --bg-soothing: #f8fbff;
+            --mint: #f0f9f9;
+            --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.06);
+            --shadow-btn: 0 6px 20px rgba(33, 150, 243, 0.28);
+            --radius-soft: 20px;
+            --radius-btn: 50px;
+            --font-family: 'Poppins', sans-serif;
+            --gold: #CFA65B;
+        }
+
+        /* =====================================================
+           GLOBAL RESET & BASE
+        ===================================================== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-family);
+            color: var(--navy);
+            background-color: var(--bg-soothing);
+            overflow-x: hidden;
+        }
+
+        /* Shared section label */
+        .section-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary-blue);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .section-headline {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: var(--navy);
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+        }
+
+        .section-subtext {
+            font-size: 1.05rem;
+            color: #546E7A;
+            max-width: 580px;
+            margin: 0 auto 52px;
+            line-height: 1.7;
+        }
+
+        /* =====================================================
+           1. STICKY NAVIGATION
+        ===================================================== */
+        .navbar-vantage {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(14px) saturate(180%);
+            -webkit-backdrop-filter: blur(14px) saturate(180%);
+            box-shadow: 0 1px 12px rgba(0, 0, 0, 0.04);
+            padding: 14px 0;
+            transition: all 0.3s ease-in-out;
+            z-index: 1050;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .navbar-vantage.scrolled {
+            background: rgba(255, 255, 255, 0.92);
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar-brand-vantage {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--navy) !important;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .navbar-brand-vantage .brand-icon {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--primary-blue), #64B5F6);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.1rem;
+        }
+
+        .btn-emergency-nav {
+            background-color: #25D366;
+            color: var(--white) !important;
+            border: none;
+            border-radius: var(--radius-btn);
+            padding: 10px 28px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn-emergency-nav:hover {
+            background-color: #1DA851;
+            box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3);
+            transform: translateY(-1px);
+        }
+
+        /* =====================================================
+           2. HERO SECTION
+        ===================================================== */
+        .hero-section {
+            min-height: calc(100vh - 72px);
+            display: flex;
+            align-items: center;
+            padding: 80px 0 60px;
+            background-color: var(--bg-soothing);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            right: -120px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(33, 150, 243, 0.06) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            bottom: -80px;
+            left: -80px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(33, 150, 243, 0.04) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .badge-professional {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--soft-blue);
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 8px 20px;
+            border-radius: var(--radius-btn);
+            margin-bottom: 24px;
+            letter-spacing: 0.3px;
+        }
+
+        .hero-headline {
+            font-size: 3.2rem;
+            font-weight: 800;
+            line-height: 1.15;
+            color: var(--navy);
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero-headline .highlight {
+            color: var(--primary-blue);
+            position: relative;
+        }
+
+        .hero-headline .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 2px;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background-color: rgba(33, 150, 243, 0.15);
+            border-radius: 4px;
+        }
+
+        .hero-subheadline {
+            font-size: 1.12rem;
+            font-weight: 400;
+            color: #546E7A;
+            line-height: 1.75;
+            margin-bottom: 36px;
+            max-width: 520px;
+        }
+
+        .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+
+        .btn-book-visit {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius-btn);
+            padding: 16px 36px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn-book-visit:hover {
+            background-color: var(--primary-blue-hover);
+            box-shadow: var(--shadow-btn);
+            transform: translateY(-2px);
+            color: var(--white);
+        }
+
+        .btn-emergency {
+            background-color: transparent;
+            color: var(--navy);
+            border: 2px solid #c8dce6;
+            border-radius: var(--radius-btn);
+            padding: 14px 36px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn-emergency:hover {
+            border-color: var(--navy);
+            background-color: var(--navy);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 480px;
+            height: auto;
+            border-radius: var(--radius-soft);
+            box-shadow: var(--shadow-soft);
+            object-fit: cover;
+            aspect-ratio: 4 / 5;
+            background-color: #dce8f0;
+        }
+
+        .trust-badge {
+            position: absolute;
+            top: 20px;
+            left: -16px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 16px;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--navy);
+            animation: float 3s ease-in-out infinite;
+            z-index: 2;
+        }
+
+        .stats-badge {
+            position: absolute;
+            bottom: 28px;
+            right: -12px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 16px;
+            padding: 14px 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: var(--navy);
+            animation: float 3s ease-in-out 1.5s infinite;
+            z-index: 2;
+        }
+
+        .stats-badge .icon-circle {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, #E8F5E9, #C8E6C9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #388E3C;
+            font-size: 1rem;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* =====================================================
+           3. EMPATHY SECTION
+        ===================================================== */
+        .empathy-section {
+            background-color: var(--mint);
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .fear-card {
+            background-color: var(--white);
+            border: 1px solid rgba(26, 55, 77, 0.224);
+            border-radius: var(--radius-soft);
+            padding: 40px 32px;
+            height: 100%;
+            transition: all 0.3s ease-in-out;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .fear-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-blue), #64B5F6);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.35s ease;
+        }
+
+        .fear-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+            border-color: transparent;
+        }
+
+        .fear-card:hover::before { transform: scaleX(1); }
+
+        .fear-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin-bottom: 24px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .fear-card:hover .fear-icon { transform: scale(1.08); }
+
+        .fear-icon.icon-pain   { background: linear-gradient(135deg, #E3F2FD, #BBDEFB); color: #1565C0; }
+        .fear-icon.icon-honest { background: linear-gradient(135deg, #FFF3E0, #FFE0B2); color: #E65100; }
+        .fear-icon.icon-gentle { background: linear-gradient(135deg, #E8F5E9, #C8E6C9); color: #2E7D32; }
+
+        .fear-card h5 {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--navy);
+            margin-bottom: 14px;
+        }
+
+        .fear-card p {
+            font-size: 0.95rem;
+            color: #546E7A;
+            line-height: 1.75;
+            margin-bottom: 0;
+        }
+
+        /* =====================================================
+           4. SERVICES GRID
+        ===================================================== */
+        .services-section {
+            background-color: var(--white);
+            padding: 120px 0;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border: 1px solid rgba(26, 55, 77, 0.224);
+            border-radius: var(--radius-soft);
+            padding: 36px 28px 32px;
+            height: 100%;
+            transition: all 0.3s ease-in-out;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+            border-color: transparent;
+        }
+
+        .service-card.featured {
+            border: 2px solid var(--primary-blue);
+            background: linear-gradient(180deg, rgba(33,150,243,0.03) 0%, var(--white) 100%);
+        }
+
+        .service-card.featured .service-featured-tag {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: var(--radius-btn);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 22px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .service-card:hover .service-icon { transform: scale(1.08); }
+
+        .si-root   { background: linear-gradient(135deg, #E3F2FD, #BBDEFB); color: #1565C0; }
+        .si-clean  { background: linear-gradient(135deg, #E8F5E9, #C8E6C9); color: #2E7D32; }
+        .si-gum    { background: linear-gradient(135deg, #FFF3E0, #FFE0B2); color: #E65100; }
+        .si-kids   { background: linear-gradient(135deg, #FCE4EC, #F8BBD0); color: #C62828; }
+
+        .service-card h5 {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            font-size: 0.92rem;
+            color: #546E7A;
+            line-height: 1.75;
+            margin-bottom: 0;
+        }
+
+        /* =====================================================
+           5. THE VANTAGE WAY (PROCESS)
+        ===================================================== */
+        .process-section {
+            background-color: var(--bg-soothing);
+            padding: 120px 0 100px;
+        }
+
+        .step-card {
+            background-color: var(--white);
+            border: 1px solid rgba(26, 55, 77, 0.224);
+            border-radius: var(--radius-soft);
+            padding: 44px 32px 36px;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .step-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+            border-color: transparent;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -10px;
+            right: 16px;
+            font-size: 7rem;
+            font-weight: 800;
+            color: rgba(33, 150, 243, 0.06);
+            line-height: 1;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .step-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 22px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .step-card:hover .step-icon { transform: scale(1.08); }
+
+        .step-icon.icon-welcome { background: linear-gradient(135deg, #E3F2FD, #BBDEFB); color: #1565C0; }
+        .step-icon.icon-checkup { background: linear-gradient(135deg, #FFF3E0, #FFE0B2); color: #E65100; }
+        .step-icon.icon-relief  { background: linear-gradient(135deg, #FCE4EC, #F8BBD0); color: #C62828; }
+
+        .step-card h5 { font-weight: 700; font-size: 1.15rem; color: var(--navy); margin-bottom: 12px; }
+        .step-card p  { font-size: 0.95rem; color: #546E7A; line-height: 1.75; margin-bottom: 0; }
+
+        .step-connector { position: relative; }
+
+        @media (min-width: 992px) {
+            .step-connector .col-lg-4:not(:last-child) .step-card::after {
+                content: '';
+                position: absolute;
+                top: 50%;
+                right: -22px;
+                width: 36px;
+                height: 2px;
+                background: linear-gradient(90deg, #BBDEFB, transparent);
+                transform: translateY(-50%);
+            }
+        }
+
+        /* =====================================================
+           6. SPECIALTY FOCUS (CHILD-FRIENDLY CARE)
+        ===================================================== */
+        .specialty-section {
+            background-color: var(--mint);
+            padding: 120px 0;
+            overflow: hidden;
+        }
+
+        .specialty-image {
+            width: 100%;
+            max-width: 480px;
+            border-radius: 24px;
+            object-fit: cover;
+            aspect-ratio: 4 / 3;
+            box-shadow: var(--shadow-soft);
+            background-color: #dce8f0;
+        }
+
+        .specialty-text h2 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 24px;
+            line-height: 1.25;
+        }
+
+        .specialty-text h2 .accent { color: var(--primary-blue); }
+
+        .specialty-text p {
+            font-size: 1rem;
+            color: #546E7A;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .specialty-features {
+            list-style: none;
+            padding: 0;
+            margin: 24px 0 0;
+        }
+
+        .specialty-features li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--navy);
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .specialty-features li .sf-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+            color: #1565C0;
+            flex-shrink: 0;
+        }
+
+        /* =====================================================
+           7. AUTHORITY SECTION (MEET THE DOCTOR)
+        ===================================================== */
+        .about-section {
+            padding: 110px 0 100px;
+            position: relative;
+            overflow: hidden;
+            background-color: var(--white);
+        }
+
+        .about-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(33, 150, 243, 0.03) 0%, rgba(26, 55, 77, 0.04) 100%);
+            clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+            pointer-events: none;
+        }
+
+        .about-section::after {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -60px;
+            width: 200px;
+            height: 200px;
+            border: 40px solid rgba(33, 150, 243, 0.04);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .about-image-col {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .about-image-frame {
+            position: relative;
+            display: inline-block;
+        }
+
+        .about-image-frame::before {
+            content: '';
+            position: absolute;
+            top: 16px;
+            left: -16px;
+            width: 100%;
+            height: 100%;
+            border-radius: 24px;
+            border: 3px solid var(--primary-blue);
+            z-index: 0;
+            opacity: 0.35;
+        }
+
+        .about-image-frame::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            right: -12px;
+            width: 100%;
+            height: 100%;
+            border-radius: 24px;
+            background: linear-gradient(135deg, rgba(207, 166, 91, 0.15), rgba(207, 166, 91, 0.05));
+            z-index: 0;
+        }
+
+        .about-image {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 24px;
+            object-fit: cover;
+            aspect-ratio: 3 / 4;
+            box-shadow: 0 20px 48px rgba(26, 55, 77, 0.12);
+            background-color: #dce8f0;
+        }
+
+        .about-image-caption {
+            position: relative;
+            z-index: 2;
+            margin-top: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #7a9aaa;
+        }
+
+        .about-text-col {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .about-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .about-heading {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: var(--navy);
+            line-height: 1.25;
+            margin-bottom: 28px;
+            letter-spacing: -0.5px;
+        }
+
+        .about-heading .accent { color: var(--primary-blue); }
+
+        .about-text-col p { font-size: 1rem; color: #546E7A; line-height: 1.8; margin-bottom: 16px; }
+        .about-text-col p strong { color: var(--navy); }
+
+        .about-quote {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--navy);
+            line-height: 1.7;
+            padding: 24px 28px;
+            margin: 24px 0 20px;
+            background: linear-gradient(135deg, rgba(207, 166, 91, 0.08), rgba(207, 166, 91, 0.03));
+            border-left: 4px solid var(--gold);
+            border-radius: 0 16px 16px 0;
+            position: relative;
+        }
+
+        .about-quote::before {
+            content: '\201C';
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 4rem;
+            color: rgba(207, 166, 91, 0.25);
+            position: absolute;
+            top: -8px;
+            left: 12px;
+            line-height: 1;
+        }
+
+        .about-quote cite {
+            display: block;
+            margin-top: 12px;
+            font-family: var(--font-family);
+            font-style: normal;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+        /* Handwritten signature */
+        .doctor-signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 16px 0 20px;
+            opacity: 0.7;
+        }
+
+        .about-socials { display: flex; gap: 12px; margin-top: 8px; }
+
+        .about-socials a {
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            color: var(--navy);
+            background-color: var(--soft-blue);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .about-socials a:hover {
+            background-color: var(--gold);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(207, 166, 91, 0.3);
+        }
+
+        /* =====================================================
+           8. CASE STUDIES / BEFORE-AFTER
+        ===================================================== */
+        .cases-section {
+            background-color: var(--bg-soothing);
+            padding: 120px 0;
+        }
+
+        .case-card {
+            background-color: var(--white);
+            border: 1px solid rgba(26, 55, 77, 0.224);
+            border-radius: var(--radius-soft);
+            overflow: hidden;
+            transition: all 0.3s ease-in-out;
+            height: 100%;
+        }
+
+        .case-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.08);
+        }
+
+        .case-images {
+            display: flex;
+            position: relative;
+        }
+
+        .case-images img {
+            width: 50%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            background-color: #dce8f0;
+        }
+
+        .case-images .case-divider {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--white);
+            box-shadow: 0 2px 12px rgba(26, 55, 77, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            z-index: 2;
+        }
+
+        .case-card-body {
+            padding: 24px 24px 28px;
+        }
+
+        .case-card-body h5 { font-weight: 700; font-size: 1.05rem; color: var(--navy); margin-bottom: 8px; }
+        .case-card-body p  { font-size: 0.9rem; color: #546E7A; line-height: 1.7; margin-bottom: 0; }
+
+        /* =====================================================
+           9. TESTIMONIALS (WALL OF GRATITUDE)
+        ===================================================== */
+        .testimonials-section {
+            background-color: var(--white);
+            padding: 120px 0 100px;
+            overflow: hidden;
+        }
+
+        .marquee-wrapper {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            margin-top: 48px;
+        }
+
+        .marquee-wrapper::before, .marquee-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: 80px;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .marquee-wrapper::before { left: 0; background: linear-gradient(90deg, var(--white) 0%, transparent 100%); }
+        .marquee-wrapper::after  { right: 0; background: linear-gradient(270deg, var(--white) 0%, transparent 100%); }
+
+        .marquee-track {
+            display: flex;
+            gap: 24px;
+            animation: marqueeScroll 50s linear infinite;
+            width: max-content;
+        }
+
+        .marquee-track:hover { animation-play-state: paused; }
+
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .review-card {
+            background-color: var(--white);
+            border: 1px solid rgba(26, 55, 77, 0.224);
+            border-radius: var(--radius-soft);
+            padding: 32px 28px 28px;
+            min-width: 340px;
+            max-width: 380px;
+            flex-shrink: 0;
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+        }
+
+        .review-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+            border-color: transparent;
+        }
+
+        .review-stars { color: #F5B731; font-size: 0.9rem; margin-bottom: 18px; letter-spacing: 2px; }
+
+        .review-text {
+            font-size: 0.95rem;
+            color: #546E7A;
+            line-height: 1.75;
+            margin-bottom: 22px;
+            font-style: italic;
+            position: relative;
+        }
+
+        .review-text::before {
+            content: '\201C';
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.4rem;
+            color: rgba(33, 150, 243, 0.15);
+            position: absolute;
+            top: -16px;
+            left: -4px;
+            line-height: 1;
+        }
+
+        .review-author { display: flex; align-items: center; gap: 14px; }
+
+        .review-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+
+        .avatar-blue   { background: linear-gradient(135deg, #2196F3, #64B5F6); }
+        .avatar-green  { background: linear-gradient(135deg, #43A047, #81C784); }
+        .avatar-orange { background: linear-gradient(135deg, #EF6C00, #FFB74D); }
+        .avatar-pink   { background: linear-gradient(135deg, #E91E63, #F48FB1); }
+        .avatar-navy   { background: linear-gradient(135deg, #1A374D, #4a7a8a); }
+        .avatar-gold   { background: linear-gradient(135deg, #CFA65B, #F0D48B); }
+        .avatar-teal   { background: linear-gradient(135deg, #00897B, #4DB6AC); }
+        .avatar-purple { background: linear-gradient(135deg, #7B1FA2, #CE93D8); }
+
+        .review-author-info h6 { font-size: 0.9rem; font-weight: 700; color: var(--navy); margin-bottom: 2px; }
+        .review-author-info span { font-size: 0.78rem; color: #8eaab8; font-weight: 500; }
+
+        .testimonials-grid-static { display: none; }
+
+        /* =====================================================
+           10. HUMANIZED FAQ
+        ===================================================== */
+        .faq-section {
+            background-color: #f8f9fa;
+            padding: 120px 0 100px;
+        }
+
+        .faq-accordion .accordion-item {
+            border: 1px solid rgba(26, 55, 77, 0.07);
+            border-radius: 16px !important;
+            margin-bottom: 16px;
+            overflow: hidden;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .faq-accordion .accordion-item:last-child { margin-bottom: 0; }
+
+        .faq-accordion .accordion-item:has(.accordion-button:not(.collapsed)) {
+            border-color: var(--primary-blue);
+            box-shadow: 0 4px 20px rgba(33, 150, 243, 0.08);
+        }
+
+        .faq-accordion .accordion-button {
+            font-family: var(--font-family);
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--navy);
+            background-color: var(--white);
+            padding: 22px 28px;
+            border: none;
+            box-shadow: none !important;
+            gap: 14px;
+            border-radius: 16px !important;
+        }
+
+        .faq-accordion .accordion-button:not(.collapsed) { color: var(--primary-blue); }
+
+        .faq-accordion .accordion-button::after { display: none; }
+
+        .faq-accordion .accordion-button .faq-toggle-icon {
+            margin-left: auto;
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            background-color: var(--soft-blue);
+            color: var(--primary-blue);
+            transition: all 0.3s ease;
+        }
+
+        .faq-accordion .accordion-button:not(.collapsed) .faq-toggle-icon {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .faq-accordion .accordion-button .icon-plus  { display: inline; }
+        .faq-accordion .accordion-button .icon-minus { display: none; }
+        .faq-accordion .accordion-button:not(.collapsed) .icon-plus  { display: none; }
+        .faq-accordion .accordion-button:not(.collapsed) .icon-minus { display: inline; }
+
+        .faq-accordion .accordion-body {
+            padding: 0 28px 24px;
+            font-size: 0.95rem;
+            color: #546E7A;
+            line-height: 1.8;
+        }
+
+        .faq-q-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .faq-q-icon.q-pain   { background: linear-gradient(135deg, #FCE4EC, #F8BBD0); color: #C62828; }
+        .faq-q-icon.q-night  { background: linear-gradient(135deg, #E8EAF6, #C5CAE9); color: #283593; }
+        .faq-q-icon.q-time   { background: linear-gradient(135deg, #FFF3E0, #FFE0B2); color: #E65100; }
+        .faq-q-icon.q-safety { background: linear-gradient(135deg, #E8F5E9, #C8E6C9); color: #2E7D32; }
+        .faq-q-icon.q-after  { background: linear-gradient(135deg, #E3F2FD, #BBDEFB); color: #1565C0; }
+
+        /* =====================================================
+           11. INTERACTIVE LOCATION SECTION
+        ===================================================== */
+        .location-section {
+            background-color: var(--white);
+            padding: 120px 0;
+        }
+
+        .location-map-col iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 420px;
+            border: 0;
+            border-radius: var(--radius-soft);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .location-info h5 {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--navy);
+            margin-bottom: 20px;
+        }
+
+        .location-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .location-info-item .li-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            flex-shrink: 0;
+            background-color: var(--soft-blue);
+            color: var(--primary-blue);
+        }
+
+        .location-info-item .li-text { font-size: 0.95rem; color: #546E7A; line-height: 1.65; }
+        .location-info-item .li-text strong { color: var(--navy); display: block; margin-bottom: 4px; font-weight: 700; }
+
+        .btn-directions {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius-btn);
+            padding: 14px 32px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-top: 8px;
+        }
+
+        .btn-directions:hover {
+            background-color: var(--primary-blue-hover);
+            box-shadow: var(--shadow-btn);
+            transform: translateY(-2px);
+            color: var(--white);
+        }
+
+        /* =====================================================
+           12. PRE-FOOTER CTA + FOOTER
+        ===================================================== */
+        .prefooter-cta {
+            background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+            padding: 72px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .prefooter-cta::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 260px;
+            height: 260px;
+            background: radial-gradient(circle, rgba(33, 150, 243, 0.12) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .prefooter-heading {
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 28px;
+        }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background-color: #25D366;
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius-btn);
+            padding: 18px 44px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            animation: pulse-wa 2s ease-in-out infinite;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1DA851;
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(37, 211, 102, 0.35);
+            animation: none;
+        }
+
+        .btn-whatsapp i { font-size: 1.3rem; }
+
+        @keyframes pulse-wa {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+            50%      { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+        }
+
+        .main-footer {
+            background-color: var(--navy);
+            color: rgba(255, 255, 255, 0.75);
+            padding: 80px 0 40px;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+            text-decoration: none;
+        }
+
+        .footer-brand .brand-icon-footer {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary-blue), #64B5F6);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.1rem;
+        }
+
+        .footer-brand span { font-weight: 700; font-size: 1.35rem; color: var(--white); }
+
+        .footer-about-text { font-size: 0.92rem; line-height: 1.75; margin-bottom: 24px; max-width: 320px; }
+
+        .footer-socials { display: flex; gap: 10px; }
+
+        .footer-socials a {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.7);
+            background-color: rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .footer-socials a:hover {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .footer-heading { font-weight: 700; font-size: 1.05rem; color: var(--white); margin-bottom: 24px; }
+
+        .footer-links { list-style: none; padding: 0; margin: 0; }
+
+        .footer-links li { margin-bottom: 12px; }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.65);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover { color: var(--white); }
+
+        .footer-contact-btn {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background-color: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 18px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.85);
+            transition: all 0.3s ease;
+        }
+
+        .footer-contact-btn:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-color: var(--primary-blue);
+            color: var(--white);
+            transform: translateX(6px);
+        }
+
+        .footer-contact-btn .fc-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            flex-shrink: 0;
+        }
+
+        .fc-icon.icon-phone { background: linear-gradient(135deg, rgba(33,150,243,0.2), rgba(33,150,243,0.1)); color: #64B5F6; }
+        .fc-icon.icon-wa    { background: linear-gradient(135deg, rgba(37,211,102,0.2), rgba(37,211,102,0.1)); color: #25D366; }
+
+        .footer-contact-btn .fc-info { font-size: 0.9rem; line-height: 1.5; }
+        .footer-contact-btn .fc-info small { display: block; font-size: 0.75rem; color: rgba(255,255,255,0.45); margin-bottom: 2px; }
+        .footer-contact-btn .fc-info span { font-weight: 600; color: var(--white); font-size: 1rem; }
+
+        .footer-divider { border: none; border-top: 1px solid rgba(255,255,255,0.08); margin: 40px 0 24px; }
+
+        .footer-bottom { text-align: center; font-size: 0.85rem; color: rgba(255,255,255,0.4); }
+        .footer-bottom span { color: rgba(255,255,255,0.55); }
+
+        /* =====================================================
+           SCROLL TO TOP BUTTON
+        ===================================================== */
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background-color: var(--navy);
+            color: var(--white);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+            box-shadow: 0 4px 16px rgba(26, 55, 77, 0.25);
+        }
+
+        .scroll-top-btn.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top-btn:hover {
+            background-color: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+
+        /* =====================================================
+           NAV LINKS
+        ===================================================== */
+        .nav-links-vantage {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links-vantage a {
+            color: var(--navy);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.92rem;
+            padding: 8px 16px;
+            border-radius: var(--radius-btn);
+            transition: all 0.3s ease-in-out;
+            position: relative;
+        }
+
+        .nav-links-vantage a:hover {
+            color: var(--primary-blue);
+            background-color: rgba(33, 150, 243, 0.06);
+        }
+
+        .nav-toggler {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--navy);
+            cursor: pointer;
+            padding: 4px;
+            line-height: 1;
+        }
+
+        /* =====================================================
+           MOBILE STICKY CTA BAR
+        ===================================================== */
+        .mobile-sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 1040;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-top: 1px solid rgba(26, 55, 77, 0.08);
+            padding: 12px 16px;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .mobile-sticky-cta .cta-inner {
+            display: flex;
+            gap: 10px;
+        }
+
+        .mobile-sticky-cta .cta-btn {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 12px;
+            border-radius: var(--radius-btn);
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-decoration: none;
+            border: none;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .cta-btn-call {
+            background-color: var(--primary-blue);
+            color: var(--white) !important;
+        }
+
+        .cta-btn-call:hover {
+            background-color: var(--primary-blue-hover);
+        }
+
+        .cta-btn-wa {
+            background-color: #25D366;
+            color: var(--white) !important;
+        }
+
+        .cta-btn-wa:hover {
+            background-color: #1DA851;
+        }
+
+        /* =====================================================
+           RESPONSIVE BREAKPOINTS
+        ===================================================== */
+        @media (max-width: 991.98px) {
+            .section-headline { font-size: 2rem; }
+            .hero-section { padding: 60px 0 40px; text-align: center; }
+            .hero-headline { font-size: 2.4rem; }
+            .hero-subheadline { margin-left: auto; margin-right: auto; }
+            .hero-buttons { justify-content: center; }
+            .hero-image-wrapper { margin-top: 48px; }
+            .trust-badge { left: 8px; }
+            .stats-badge { right: 8px; }
+
+            .nav-links-vantage { display: none; }
+            .nav-toggler { display: block; }
+            .mobile-sticky-cta { display: block; }
+
+            .about-section::before { display: none; }
+            .about-text-col { text-align: center; margin-top: 48px; }
+            .about-heading { font-size: 1.9rem; }
+            .about-socials { justify-content: center; }
+            .about-quote { text-align: left; }
+            .doctor-signature { text-align: center; }
+
+            .specialty-text { text-align: center; margin-top: 40px; }
+            .specialty-text h2 { font-size: 1.9rem; }
+            .specialty-features { display: inline-block; text-align: left; }
+
+            .prefooter-heading { font-size: 1.9rem; }
+
+            .main-footer { text-align: center; padding-bottom: 90px; }
+            .footer-brand { justify-content: center; }
+            .footer-about-text { margin-left: auto; margin-right: auto; }
+            .footer-socials { justify-content: center; }
+            .footer-contact-btn { max-width: 360px; margin-left: auto; margin-right: auto; }
+
+            .scroll-top-btn { bottom: 80px; }
+        }
+
+        @media (max-width: 767.98px) {
+            .marquee-wrapper { display: none; }
+            .testimonials-grid-static { display: block; margin-top: 40px; }
+            .testimonials-grid-static .review-card { min-width: unset; max-width: 100%; margin-bottom: 20px; }
+        }
+
+        @media (max-width: 575.98px) {
+            .hero-headline { font-size: 2rem; }
+            .hero-subheadline { font-size: 1rem; }
+            .btn-book-visit, .btn-emergency { padding: 14px 28px; font-size: 0.95rem; width: 100%; justify-content: center; }
+            .hero-buttons { flex-direction: column; }
+            .trust-badge, .stats-badge { font-size: 0.8rem; padding: 10px 16px; }
+
+            .fear-card { padding: 32px 24px; }
+            .step-card { padding: 36px 24px 28px; }
+            .step-number { font-size: 5rem; }
+
+            .about-heading { font-size: 1.6rem; }
+            .about-quote { font-size: 1.05rem; padding: 20px 22px; }
+            .about-image-frame::before { top: 10px; left: -10px; }
+            .about-image-frame::after  { bottom: -8px; right: -8px; }
+
+            .faq-accordion .accordion-button { font-size: 0.95rem; padding: 18px 20px; }
+            .faq-accordion .accordion-body  { padding: 0 20px 20px; }
+            .faq-q-icon { display: none; }
+
+            .location-map-col iframe { min-height: 280px; }
+
+            .prefooter-heading { font-size: 1.5rem; }
+            .btn-whatsapp { padding: 16px 36px; font-size: 1rem; width: 100%; justify-content: center; }
+            .footer-contact-btn { padding: 16px 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================
+         1. STICKY NAVIGATION
+    ===================================================== -->
+    <nav class="navbar navbar-vantage sticky-top">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="#home" class="navbar-brand-vantage">
+                <span class="brand-icon"><i class="bi bi-plus-lg"></i></span>
+                Vantage Dental
+            </a>
+            <ul class="nav-links-vantage">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+            <div class="d-flex align-items-center gap-3">
+                <a href="tel:+920000000000" class="btn-emergency-nav d-none d-lg-flex">
+                    <i class="bi bi-telephone-fill"></i>
+                    Emergency Call
+                </a>
+                <button class="nav-toggler" id="navToggler" aria-label="Toggle navigation">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =====================================================
+         2. HERO SECTION
+    ===================================================== -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6">
+                    <span class="badge-professional">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Professional Care in Faisalabad
+                    </span>
+                    <h1 class="hero-headline">
+                        Expert Dental Care<br>That <span class="highlight">Doesn't Hurt.</span>
+                    </h1>
+                    <p class="hero-subheadline">
+                        Stop living with tooth pain. Join <strong>50+ happy patients</strong> who trust
+                        <strong>Dr.&nbsp;Anzal Tehreem</strong> for gentle, professional, and painless root canals.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#book" class="btn-book-visit">
+                            <i class="bi bi-calendar-check"></i> Book My Visit
+                        </a>
+                        <a href="tel:+920000000000" class="btn-emergency">
+                            <i class="bi bi-telephone-outbound"></i> Emergency Call
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-wrapper">
+                        <div class="trust-badge"><span>&#11088;</span> 5-Star Trusted</div>
+                        <img src="https://placehold.co/480x600/dce8f0/1A374D?text=Dr.+Anzal+Tehreem&font=poppins"
+                             alt="Dr. Anzal Tehreem - Vantage Dental Clinic, Faisalabad" class="hero-image">
+                        <div class="stats-badge">
+                            <span class="icon-circle"><i class="bi bi-emoji-smile-fill"></i></span>
+                            <span><strong>50+</strong> Happy Patients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         3. EMPATHY SECTION
+    ===================================================== -->
+    <section class="empathy-section" id="empathy">
+        <div class="container">
+            <div class="text-center mb-2">
+                <h6 class="section-label">Your Comfort First</h6>
+                <h2 class="section-headline" style="margin-bottom:56px;">We Know the Dentist Can Be Scary.</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="fear-card">
+                        <div class="fear-icon icon-pain"><i class="bi bi-lightning-charge"></i></div>
+                        <h5>Pain-Free Technology</h5>
+                        <p>Our modern equipment and gentle anesthetic techniques mean most patients report feeling <strong>95% less pain</strong>. Comfort is built into every tool we use.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="fear-card">
+                        <div class="fear-icon icon-honest"><i class="bi bi-chat-heart"></i></div>
+                        <h5>Honest Explanations</h5>
+                        <p>Dr.&nbsp;Anzal Tehreem explains every step in <strong>simple words</strong> so you always know what's happening. No medical jargon, just clarity and trust.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="fear-card">
+                        <div class="fear-icon icon-gentle"><i class="bi bi-hand-thumbs-up"></i></div>
+                        <h5>Gentle Care, Every Time</h5>
+                        <p>From the moment you walk in, our team treats you with <strong>patience and kindness</strong>. We go at your pace, never rushing your comfort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         4. SERVICES GRID
+    ===================================================== -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="section-label">Our Services</h6>
+                <h2 class="section-headline">Solutions for Every Smile.</h2>
+                <p class="section-subtext">From routine cleanings to complex root canals, we deliver tailored care that puts your comfort first.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card featured">
+                        <span class="service-featured-tag">Specialty</span>
+                        <div class="service-icon si-root"><i class="bi bi-clipboard2-pulse"></i></div>
+                        <h5>Root Canal Specialist</h5>
+                        <p>Our flagship service. Dr.&nbsp;Anzal's painless root canal technique has become the reason patients travel from across Punjab.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon si-clean"><i class="bi bi-droplet-half"></i></div>
+                        <h5>Teeth Cleaning</h5>
+                        <p>Professional scaling and polishing to remove plaque and tartar, leaving your teeth sparkling clean and healthy.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon si-gum"><i class="bi bi-grid-3x3-gap"></i></div>
+                        <h5>Gum Fillings</h5>
+                        <p>Restore damaged or decayed teeth with tooth-colored fillings that look natural and protect your oral health long-term.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon si-kids"><i class="bi bi-balloon-heart"></i></div>
+                        <h5>Pediatric (Kids) Dentistry</h5>
+                        <p>Making little ones feel brave and comfortable. Child-friendly tools, fun explanations, and zero scary moments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         5. THE VANTAGE WAY (PROCESS)
+    ===================================================== -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="section-label">The Vantage Way</h6>
+                <h2 class="section-headline">Your Journey to a Pain-Free Smile.</h2>
+                <p class="section-subtext">Getting expert dental care is simpler than you think. Just three easy steps.</p>
+            </div>
+            <div class="row g-4 step-connector">
+                <div class="col-lg-4 col-md-6">
+                    <div class="step-card">
+                        <span class="step-number">01</span>
+                        <div class="step-icon icon-welcome"><i class="bi bi-calendar2-check"></i></div>
+                        <h5>Book Your Visit</h5>
+                        <p>Book your visit online or via WhatsApp. We'll find a time that fits your busy schedule, even for late-night emergencies.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="step-card">
+                        <span class="step-number">02</span>
+                        <div class="step-icon icon-checkup"><i class="bi bi-search-heart"></i></div>
+                        <h5>The Gentle Checkup</h5>
+                        <p>Dr.&nbsp;Anzal performs a detailed, gentle exam. She'll explain the 'Why' and 'How' of your treatment before we ever begin.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="step-card">
+                        <span class="step-number">03</span>
+                        <div class="step-icon icon-relief"><i class="bi bi-heart-pulse"></i></div>
+                        <h5>Feel the Relief</h5>
+                        <p>Walk out of our clinic feeling relieved and smiling. We follow up to ensure you are healing perfectly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         6. SPECIALTY FOCUS (CHILD-FRIENDLY CARE)
+    ===================================================== -->
+    <section class="specialty-section" id="kids">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6 text-center">
+                    <img src="https://placehold.co/480x360/dce8f0/1A374D?text=Happy+Kids+at+Vantage&font=poppins"
+                         alt="Child-friendly dental care at Vantage Dental" class="specialty-image">
+                </div>
+                <div class="col-lg-6 specialty-text">
+                    <h6 class="section-label">For Little Smiles</h6>
+                    <h2>Making Kids Feel <span class="accent">Brave &amp; Comfortable.</span></h2>
+                    <p>We understand that a child's first dental experience shapes their lifelong relationship with oral health. That's why our clinic is designed to be warm, colorful, and completely non-threatening.</p>
+                    <p>Dr.&nbsp;Anzal uses <strong>child-friendly language</strong> and shows every tool before using it, so your child always knows what to expect &mdash; no surprises, no tears.</p>
+                    <ul class="specialty-features">
+                        <li><span class="sf-icon"><i class="bi bi-stars"></i></span> Fun, age-appropriate explanations</li>
+                        <li><span class="sf-icon"><i class="bi bi-emoji-laughing"></i></span> Comfort-first approach for anxious kids</li>
+                        <li><span class="sf-icon"><i class="bi bi-award"></i></span> "Brave Patient" sticker reward system</li>
+                        <li><span class="sf-icon"><i class="bi bi-shield-check"></i></span> Gentle techniques designed for tiny teeth</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         7. AUTHORITY SECTION (MEET THE DOCTOR)
+    ===================================================== -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-5 about-image-col">
+                    <div class="about-image-frame">
+                        <img src="https://placehold.co/400x530/dce8f0/1A374D?text=Dr.+Anzal+Tehreem&font=poppins"
+                             alt="Dr. Anzal Tehreem - Vantage Dental Clinic" class="about-image">
+                    </div>
+                    <p class="about-image-caption">Leading the team at Vantage Dental.</p>
+                </div>
+                <div class="col-lg-6 offset-lg-1 about-text-col">
+                    <span class="about-label">About the Doctor</span>
+                    <h2 class="about-heading">
+                        Meet Dr.&nbsp;Anzal Tehreem&nbsp;&mdash; <span class="accent">Your Partner</span> in Dental&nbsp;Health.
+                    </h2>
+                    <p>
+                        With years of dedicated clinical experience, <strong>Dr.&nbsp;Anzal Tehreem</strong> has earned a reputation for combining medical precision with a genuinely <strong>humble and patient</strong> approach. She understands that a dental visit can feel intimidating &mdash; and she's made it her mission to change that, one smile at a time.
+                    </p>
+                    <p>
+                        As a specialist in <strong>painless root canals</strong>, she brings world-class technique to Faisalabad, ensuring every patient leaves pain-free and confident. Her deep dedication to the <strong>FSD community</strong> goes beyond the clinic &mdash; she believes accessible, honest dental care is a right, not a luxury.
+                    </p>
+                    <blockquote class="about-quote">
+                        I believe a visit to the dentist should be a conversation, not a procedure.
+                        <cite>&mdash; Dr. Anzal Tehreem</cite>
+                    </blockquote>
+                    <div class="doctor-signature">Dr. Anzal Tehreem</div>
+                    <div class="about-socials">
+                        <a href="javascript:void(0)" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="javascript:void(0)" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://wa.me/920000000000" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        <a href="javascript:void(0)" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         8. CASE STUDIES / BEFORE-AFTER
+    ===================================================== -->
+    <section class="cases-section" id="cases">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="section-label">Smile Transformations</h6>
+                <h2 class="section-headline">See the Difference We Make.</h2>
+                <p class="section-subtext">Real results from real patients. Every smile tells a story of trust and expert care.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="case-card">
+                        <div class="case-images">
+                            <img src="https://placehold.co/240x180/e8d5c4/1A374D?text=Before&font=poppins" alt="Before treatment">
+                            <img src="https://placehold.co/240x180/d4ecd9/1A374D?text=After&font=poppins" alt="After treatment">
+                            <span class="case-divider"><i class="bi bi-arrow-right"></i></span>
+                        </div>
+                        <div class="case-card-body">
+                            <h5>Root Canal Recovery</h5>
+                            <p>Patient experienced severe pain for weeks. After a single painless root canal session, they left smiling and pain-free.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="case-card">
+                        <div class="case-images">
+                            <img src="https://placehold.co/240x180/e8d5c4/1A374D?text=Before&font=poppins" alt="Before treatment">
+                            <img src="https://placehold.co/240x180/d4ecd9/1A374D?text=After&font=poppins" alt="After treatment">
+                            <span class="case-divider"><i class="bi bi-arrow-right"></i></span>
+                        </div>
+                        <div class="case-card-body">
+                            <h5>Deep Cleaning Transformation</h5>
+                            <p>Years of tartar buildup removed in one thorough cleaning session. Gums restored to healthy pink, teeth visibly brighter.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="case-card">
+                        <div class="case-images">
+                            <img src="https://placehold.co/240x180/e8d5c4/1A374D?text=Before&font=poppins" alt="Before treatment">
+                            <img src="https://placehold.co/240x180/d4ecd9/1A374D?text=After&font=poppins" alt="After treatment">
+                            <span class="case-divider"><i class="bi bi-arrow-right"></i></span>
+                        </div>
+                        <div class="case-card-body">
+                            <h5>Pediatric Filling Success</h5>
+                            <p>A nervous 7-year-old came in crying and left proud with a "Brave Patient" sticker. Cavity filled in under 20 minutes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         9. TESTIMONIALS (WALL OF GRATITUDE)
+    ===================================================== -->
+    <section class="testimonials-section" id="reviews">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="section-label">Wall of Gratitude</h6>
+                <h2 class="section-headline">What Our Patients Are Saying.</h2>
+                <p class="section-subtext">Join <strong>50+ neighbors in FSD</strong> who found relief and confidence at our clinic.</p>
+            </div>
+        </div>
+
+        <!-- Marquee (Desktop/Tablet) -->
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <!-- 8 Reviews -->
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">I travel 80 KM for my treatment because the satisfaction level here is unmatched.</p>
+                    <div class="review-author"><div class="review-avatar avatar-blue">AH</div><div class="review-author-info"><h6>Abdul Haseeb</h6><span>Travels 80km for care</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Painless treatment! My pain was reduced by 95% after the first visit. Dr. Anzal is very humble.</p>
+                    <div class="review-author"><div class="review-avatar avatar-pink">HF</div><div class="review-author-info"><h6>Hira Fatima</h6><span>95% pain relief</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Even at late night in an emergency, they provided relief and minor surgery. Highly recommended!</p>
+                    <div class="review-author"><div class="review-avatar avatar-green">RA</div><div class="review-author-info"><h6>Rumiza Ali</h6><span>Emergency patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Dr. Anzal is very polite and professional. Left feeling relieved and smiling!</p>
+                    <div class="review-author"><div class="review-avatar avatar-orange">RM</div><div class="review-author-info"><h6>Rimsha Malik</h6><span>Verified Patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Everything was explained clearly. Highly professional and friendly environment.</p>
+                    <div class="review-author"><div class="review-avatar avatar-navy">NA</div><div class="review-author-info"><h6>Nadeem Ansari</h6><span>Verified Patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">High quality service with less waiting time. Very satisfied.</p>
+                    <div class="review-author"><div class="review-avatar avatar-gold">SA</div><div class="review-author-info"><h6>Shanza Asif</h6><span>Verified Patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">I was so scared before coming, but Dr. Anzal made me feel completely at ease. The root canal was pain-free! Truly a blessing.</p>
+                    <div class="review-author"><div class="review-avatar avatar-teal">AK</div><div class="review-author-info"><h6>Ayesha Khan</h6><span>First-time patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Took my 5-year-old daughter here. She was laughing by the end! The kids' experience is amazing. Will be coming back.</p>
+                    <div class="review-author"><div class="review-avatar avatar-purple">UI</div><div class="review-author-info"><h6>Usman Iqbal</h6><span>Parent</span></div></div>
+                </div>
+
+                <!-- Duplicates for seamless marquee loop -->
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">I travel 80 KM for my treatment because the satisfaction level here is unmatched.</p>
+                    <div class="review-author"><div class="review-avatar avatar-blue">AH</div><div class="review-author-info"><h6>Abdul Haseeb</h6><span>Travels 80km for care</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Painless treatment! My pain was reduced by 95% after the first visit. Dr. Anzal is very humble.</p>
+                    <div class="review-author"><div class="review-avatar avatar-pink">HF</div><div class="review-author-info"><h6>Hira Fatima</h6><span>95% pain relief</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Even at late night in an emergency, they provided relief and minor surgery. Highly recommended!</p>
+                    <div class="review-author"><div class="review-avatar avatar-green">RA</div><div class="review-author-info"><h6>Rumiza Ali</h6><span>Emergency patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Dr. Anzal is very polite and professional. Left feeling relieved and smiling!</p>
+                    <div class="review-author"><div class="review-avatar avatar-orange">RM</div><div class="review-author-info"><h6>Rimsha Malik</h6><span>Verified Patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Everything was explained clearly. Highly professional and friendly environment.</p>
+                    <div class="review-author"><div class="review-avatar avatar-navy">NA</div><div class="review-author-info"><h6>Nadeem Ansari</h6><span>Verified Patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">High quality service with less waiting time. Very satisfied.</p>
+                    <div class="review-author"><div class="review-avatar avatar-gold">SA</div><div class="review-author-info"><h6>Shanza Asif</h6><span>Verified Patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">I was so scared before coming, but Dr. Anzal made me feel completely at ease. The root canal was pain-free! Truly a blessing.</p>
+                    <div class="review-author"><div class="review-avatar avatar-teal">AK</div><div class="review-author-info"><h6>Ayesha Khan</h6><span>First-time patient</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                    <p class="review-text">Took my 5-year-old daughter here. She was laughing by the end! The kids' experience is amazing. Will be coming back.</p>
+                    <div class="review-author"><div class="review-avatar avatar-purple">UI</div><div class="review-author-info"><h6>Usman Iqbal</h6><span>Parent</span></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Static Grid (Mobile) -->
+        <div class="container testimonials-grid-static">
+            <div class="row g-4">
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">I travel 80 KM for my treatment because the satisfaction level here is unmatched.</p><div class="review-author"><div class="review-avatar avatar-blue">AH</div><div class="review-author-info"><h6>Abdul Haseeb</h6><span>Travels 80km</span></div></div></div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">Painless treatment! My pain was reduced by 95%. Dr. Anzal is very humble.</p><div class="review-author"><div class="review-avatar avatar-pink">HF</div><div class="review-author-info"><h6>Hira Fatima</h6><span>95% pain relief</span></div></div></div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">Even at late night in an emergency, they provided relief and minor surgery.</p><div class="review-author"><div class="review-avatar avatar-green">RA</div><div class="review-author-info"><h6>Rumiza Ali</h6><span>Emergency patient</span></div></div></div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">Dr. Anzal is very polite and professional. Left feeling relieved and smiling!</p><div class="review-author"><div class="review-avatar avatar-orange">RM</div><div class="review-author-info"><h6>Rimsha Malik</h6><span>Verified Patient</span></div></div></div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">Everything was explained clearly. Highly professional and friendly.</p><div class="review-author"><div class="review-avatar avatar-navy">NA</div><div class="review-author-info"><h6>Nadeem Ansari</h6><span>Verified Patient</span></div></div></div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">High quality service with less waiting time. Very satisfied.</p><div class="review-author"><div class="review-avatar avatar-gold">SA</div><div class="review-author-info"><h6>Shanza Asif</h6><span>Verified Patient</span></div></div></div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">Dr. Anzal made me feel completely at ease. The root canal was pain-free!</p><div class="review-author"><div class="review-avatar avatar-teal">AK</div><div class="review-author-info"><h6>Ayesha Khan</h6><span>First-time patient</span></div></div></div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="review-card"><div class="review-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div><p class="review-text">Took my 5-year-old daughter here. She was laughing by the end!</p><div class="review-author"><div class="review-avatar avatar-purple">UI</div><div class="review-author-info"><h6>Usman Iqbal</h6><span>Parent</span></div></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         10. HUMANIZED FAQ
+    ===================================================== -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="section-label">Your Safety Net</h6>
+                <h2 class="section-headline">Still Have Questions?</h2>
+                <p class="section-subtext">We understand that dental visits can be nerve-wracking. Here are some honest answers to help you feel at ease.</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 offset-lg-2">
+                    <div class="accordion faq-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                    <span class="faq-q-icon q-pain"><i class="bi bi-heart-pulse"></i></span>
+                                    Will I be in pain during the treatment?
+                                    <span class="faq-toggle-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-dash-lg icon-minus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">This is our most common question! Thanks to Dr.&nbsp;Anzal's gentle approach and modern techniques, most patients tell us they feel <strong>little to no discomfort</strong>. Many report a <strong>95% reduction in pain</strong> immediately after their first visit.</div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                    <span class="faq-q-icon q-night"><i class="bi bi-moon-stars"></i></span>
+                                    What if I have an emergency at 2 AM?
+                                    <span class="faq-toggle-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-dash-lg icon-minus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Toothaches don't follow a 9-to-5 schedule. We offer <strong>emergency support</strong> for urgent cases to ensure you don't have to spend a night in agony. Just call or WhatsApp us.</div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                    <span class="faq-q-icon q-time"><i class="bi bi-clock-history"></i></span>
+                                    How long will my root canal take?
+                                    <span class="faq-toggle-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-dash-lg icon-minus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">We value your time. Depending on the case, we aim for efficient, high-quality care with <strong>minimal waiting time</strong>. Dr.&nbsp;Anzal will give you a clear timeline during your first consultation.</div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                    <span class="faq-q-icon q-safety"><i class="bi bi-shield-check"></i></span>
+                                    Is the clinic really safe and hygienic?
+                                    <span class="faq-toggle-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-dash-lg icon-minus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Absolutely. We follow <strong>top-notch international hygiene and sterilization standards</strong>. Your safety is our number one priority &mdash; it's non-negotiable.</div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                    <span class="faq-q-icon q-after"><i class="bi bi-bandaid"></i></span>
+                                    Will I be in pain tomorrow after the procedure?
+                                    <span class="faq-toggle-icon"><i class="bi bi-plus-lg icon-plus"></i><i class="bi bi-dash-lg icon-minus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Most patients feel <strong>immediate relief</strong> after treatment. Some mild tenderness is normal for a day or two, but Dr.&nbsp;Anzal will provide clear aftercare instructions and is always a call away if you need reassurance.</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         11. INTERACTIVE LOCATION SECTION
+    ===================================================== -->
+    <section class="location-section" id="location">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="section-label">Find Us</h6>
+                <h2 class="section-headline">Visit Our Clinic in Faisalabad.</h2>
+            </div>
+            <div class="row gy-5 align-items-stretch">
+                <div class="col-lg-7 location-map-col">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d218858.05328498296!2d72.9345862!3d31.4187064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x392269c00b6e1b4d%3A0x9af5a5398ca1b8d8!2sFaisalabad%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                        allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Vantage Dental Clinic Location">
+                    </iframe>
+                </div>
+                <div class="col-lg-5">
+                    <div class="location-info">
+                        <h5>Clinic Hours &amp; Details</h5>
+
+                        <div class="location-info-item">
+                            <span class="li-icon"><i class="bi bi-clock"></i></span>
+                            <div class="li-text">
+                                <strong>Working Hours</strong>
+                                Mon &ndash; Sat: 9:00 AM &ndash; 9:00 PM<br>
+                                Emergency: <span style="color:var(--primary-blue);">24/7 Available</span>
+                            </div>
+                        </div>
+
+                        <div class="location-info-item">
+                            <span class="li-icon"><i class="bi bi-geo-alt"></i></span>
+                            <div class="li-text">
+                                <strong>Visit Us</strong>
+                                Vantage Dental Clinic<br>
+                                Faisalabad, Punjab, Pakistan
+                            </div>
+                        </div>
+
+                        <div class="location-info-item">
+                            <span class="li-icon"><i class="bi bi-telephone"></i></span>
+                            <div class="li-text">
+                                <strong>Call or WhatsApp</strong>
+                                <a href="tel:+920000000000" style="color:var(--navy);text-decoration:none;">+92 (000) 000-0000</a>
+                            </div>
+                        </div>
+
+                        <div class="location-info-item">
+                            <span class="li-icon"><i class="bi bi-envelope"></i></span>
+                            <div class="li-text">
+                                <strong>Email</strong>
+                                <a href="mailto:info@vantagedental.pk" style="color:var(--navy);text-decoration:none;">info@vantagedental.pk</a>
+                            </div>
+                        </div>
+
+                        <a href="https://maps.google.com/?q=Faisalabad+Pakistan" target="_blank" class="btn-directions" aria-label="Get directions to Vantage Dental Clinic">
+                            <i class="bi bi-map"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         12. PRE-FOOTER CTA
+    ===================================================== -->
+    <!-- <section class="prefooter-cta" id="book">
+        <div class="container">
+            <h2 class="prefooter-heading">Ready to smile again?<br>We're just a message away.</h2>
+            <a href="https://wa.me/920000000000" target="_blank" class="btn-whatsapp">
+                <i class="bi bi-whatsapp"></i> Chat with Dr. Anzal
+            </a>
+        </div>
+    </section> -->
+
+    <!-- =====================================================
+         THE "OPEN DOOR" FOOTER
+    ===================================================== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row gy-5">
+                <!-- Col 1: Brand -->
+                <div class="col-lg-4">
+                    <a href="#home" class="footer-brand">
+                        <span class="brand-icon-footer"><i class="bi bi-plus-lg"></i></span>
+                        <span>Vantage Dental</span>
+                    </a>
+                    <p class="footer-about-text">Providing expert, compassionate dental care to families across Faisalabad. Your comfort, your smile, your confidence &mdash; that's our mission.</p>
+                    <div class="footer-socials">
+                        <a href="javascript:void(0)" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="javascript:void(0)" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://wa.me/920000000000" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <!-- Col 2: Quick Links -->
+                <div class="col-lg-4">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="bi bi-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="bi bi-chevron-right"></i> Services</a></li>
+                        <li><a href="#about"><i class="bi bi-chevron-right"></i> Meet Dr. Anzal</a></li>
+                        <li><a href="#reviews"><i class="bi bi-chevron-right"></i> Patient Reviews</a></li>
+                        <li><a href="#faq"><i class="bi bi-chevron-right"></i> FAQ</a></li>
+                        <li><a href="#location"><i class="bi bi-chevron-right"></i> Location &amp; Hours</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3: Contact -->
+                <div class="col-lg-4">
+                    <h5 class="footer-heading">Get in Touch</h5>
+                    <a href="tel:+920000000000" class="footer-contact-btn">
+                        <span class="fc-icon icon-phone"><i class="bi bi-telephone-fill"></i></span>
+                        <span class="fc-info"><small>Call Us Directly</small><span>+92 (000) 000-0000</span></span>
+                    </a>
+                    <a href="https://wa.me/920000000000" target="_blank" class="footer-contact-btn">
+                        <span class="fc-icon icon-wa"><i class="bi bi-whatsapp"></i></span>
+                        <span class="fc-info"><small>WhatsApp Chat</small><span>Chat Now</span></span>
+                    </a>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>Vantage Dental Clinic</span>. Designed with care for your smile.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA Bar -->
+    <div class="mobile-sticky-cta">
+        <div class="cta-inner">
+            <a href="tel:+920000000000" class="cta-btn cta-btn-call">
+                <i class="bi bi-telephone-fill"></i> Call Now
+            </a>
+            <a href="https://wa.me/920000000000" target="_blank" class="cta-btn cta-btn-wa">
+                <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        /* --- Navbar scroll shadow --- */
+        window.addEventListener('scroll', function () {
+            var nav = document.querySelector('.navbar-vantage');
+            if (nav) nav.classList.toggle('scrolled', window.scrollY > 10);
+        });
+
+        /* --- Scroll to Top Button --- */
+        var scrollBtn = document.getElementById('scrollTopBtn');
+
+        window.addEventListener('scroll', function () {
+            if (scrollBtn) scrollBtn.classList.toggle('visible', window.scrollY > 400);
+        });
+
+        if (scrollBtn) {
+            scrollBtn.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        /* --- Smooth Scroll for anchor links --- */
+        document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+            anchor.addEventListener('click', function (e) {
+                var href = this.getAttribute('href');
+                if (href === '#') return;
+                var target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    var navHeight = document.querySelector('.navbar-vantage');
+                    var offset = navHeight ? navHeight.offsetHeight + 10 : 80;
+                    var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({ top: top, behavior: 'smooth' });
+                }
+            });
+        });
+
+        /* --- Mobile Nav Toggler --- */
+        var navToggler = document.getElementById('navToggler');
+        var navLinks = document.querySelector('.nav-links-vantage');
+        if (navToggler && navLinks) {
+            navToggler.addEventListener('click', function () {
+                var isOpen = navLinks.style.display === 'flex';
+                navLinks.style.display = isOpen ? 'none' : 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '100%';
+                navLinks.style.left = '0';
+                navLinks.style.right = '0';
+                navLinks.style.background = 'rgba(255,255,255,0.96)';
+                navLinks.style.backdropFilter = 'blur(14px)';
+                navLinks.style.padding = '16px 24px';
+                navLinks.style.boxShadow = '0 8px 32px rgba(0,0,0,0.08)';
+                navLinks.style.borderRadius = '0 0 20px 20px';
+                navLinks.style.gap = '4px';
+                navToggler.querySelector('i').className = isOpen ? 'bi bi-list' : 'bi bi-x-lg';
+            });
+        }
+    </script>
+</body>
+</html>
